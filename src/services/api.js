@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const api = axios.create({
     //baseURL: 'http://localhost:3000/api', // Tu backend orquestador
-    baseURL: 'https://backend-reservas-nsw8.onrender.com', // Tu backend orquestador
+    baseURL: 'https://backend-reservas-nsw8.onrender.com/api', // Tu backend orquestador
 });
 
 // Interceptor: Inyecta el token en los headers si existe
